@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Information - CSS Selectors</title>
+    <style>
+        /* 1. Universal Selector */
+        * {
+            font-family: Arial, sans-serif;
+            box-sizing: border-box;
+        }
+        /* Element Selector */
+        p {
+            color: darkblue;
+            font-size: 17px;
+        }
+        /* 2. ID Selector */
+        #main-heading {
+            color: white;
+            background-color: darkgreen;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* 3. Class Selector */
+        .course-description {
+            color: purple;
+            font-style: italic;
+        }
+
+        /* 4. Grouping Selector */
+        h1,
+        h2 {
+            text-transform: uppercase;
+        }
+
+        /* 5. Descendant Selector */
+        div p {
+            background-color: lightyellow;
+        }
+
+        /* 6. Child Selector */
+        div>p {
+            border-left: 4px solid green;
+            padding: 8px;
+        }
+
+        /* 7. Adjacent Sibling Selector */
+        h2+p {
+            color: red;
+            font-weight: bold;
+        }
+
+        /* 8. General Sibling Selector */
+        h2~p {
+            letter-spacing: 1px;
+        }
+
+        /* 9. Attribute Selector */
+        input[type="text"] {
+            background-color: lightblue;
+            border: 2px solid navy;
+            padding: 8px;
+        }
+
+        input[type="email"] {
+            background-color: lightyellow;
+            padding: 8px;
+        }
+
+        /* 10. Pseudo-class :hover */
+        button:hover {
+            background-color: green;
+            color: white;
+            cursor: pointer;
+        }
+
+        /* Pseudo-class :focus */
+        input:focus {
+            background-color: lightpink;
+            border: 2px solid red;
+        }
+
+        /* Pseudo-class :first-child */
+        li:first-child {
+            color: red;
+            font-weight: bold;
+        }
+
+        /* Pseudo-class :last-child */
+        li:last-child {
+            color: green;
+            font-weight: bold;
+        }
+
+        /* Pseudo-class :nth-child() */
+        li:nth-child(2) {
+            background-color: lightblue;
+        }
+
+        li:nth-child(odd) {
+            text-decoration: underline;
+        }
+
+        /* 11. Pseudo-element ::first-letter */
+        .description::first-letter {
+            color: red;
+            font-size: 35px;
+            font-weight: bold;
+        }
+
+        /* Pseudo-element ::first-line */
+        .description::first-line {
+            color: darkgreen;
+            font-weight: bold;
+        }
+
+        /* Pseudo-element ::before */
+        .course-list::before {
+            content: "Available Courses: ";
+            color: red;
+            font-weight: bold;
+        }
+
+        /* Pseudo-element ::after */
+        .course-list::after {
+            content: " - End of Course List";
+            color: blue;
+            font-weight: bold;
+        }
+
+        /* Link Pseudo-classes */
+        a:hover {
+            color: red;
+        }
+
+        a:visited {
+            color: purple;
+        }
+
+        /* Buttons */
+        button {
+            padding: 10px 20px;
+            border: none;
+            background-color: orange;
+            border-radius: 5px;
+        }
+
+        /* Form */
+        fieldset {
+            background-color: #f0f0f0;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body></body>
+    <h1 id="main-heading">Course Information Webpage</h1>
+    <hr>
+    <h2>About Our Courses</h2>
+    <p class="description">
+        Our training program provides students with practical
+        knowledge of programming languages and web technologies.
+        Students can improve their technical skills through
+        assignments and real-time projects.
+    </p>
+    <hr>
+    <!-- Descendant and Child Selectors -->
+    <h2>Course Details</h2>
+    <div>
+        <p>
+            HTML is used to create the structure of webpages.
+        </p>
+        <p>
+            CSS is used to design and style webpages.
+        </p>
+        <section>
+            <p>
+                JavaScript is used to make webpages interactive.
+            </p>
+        </section>
+    </div>
+    <hr>
+    <!-- Course List -->
+    <h2>Available Courses</h2>
+    <p class="course-list"></p>
+    <ol>
+        <li>HTML Fundamentals</li>
+        <li>CSS Fundamentals</li>
+        <li>JavaScript Programming</li>
+        <li>Java Programming</li>
+        <li>.NET Full Stack Development</li>
+    </ol>
+    <hr>
+    <!-- Student Details -->
+    <h2>Student Details</h2>
+    <div>
+        <p>Name: Madhan</p>
+        <p>Branch: Information Technology</p>
+        <p>Qualification: B.Tech</p>
+    </div>
+    <hr>
+    <!-- Registration Form -->
+    <h2>Course Registration</h2>
+    <form action="#">
+        <fieldset>
+            <legend>Student Registration</legend>
+
+            <label for="name">Student Name:</label>
+            <input type="text" id="name" placeholder="Enter Student Name">
+            <br><br>
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" placeholder="Enter Email">
+            <br><br>
+            <label for="course">Select Course:</label>
+            <select id="course">
+                <option>HTML</option>
+                <option>CSS</option>
+                <option>JavaScript</option>
+                <option>.NET Full Stack</option>
+            </select>
+            <br><br>
+            <button type="submit">Register</button>
+            <button type="reset">Reset</button>
+        </fieldset>
+    </form>
+    <hr>
+    <!-- Links -->
+    <h2>Useful Learning Links</h2>
+    <p>
+        <a href="https://www.w3schools.com/html/" target="_blank">
+            Learn HTML
+        </a>
+    </p>
+    <p>
+        <a href="https://www.w3schools.com/css/" target="_blank">
+            Learn CSS
+        </a>
+    </p>
+    <p>
+        <a href="https://www.w3schools.com/js/" target="_blank">
+            Learn JavaScript
+        </a>
+    </p>
+    <hr>
+    <h2 align="center">Thank You!</h2>
+</body>
+</html>
