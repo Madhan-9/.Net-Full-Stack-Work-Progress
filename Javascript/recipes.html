@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Application</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            color: darkgreen;
+        }
+        #container {
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            gap: 25px;
+            border: 2px solid black;
+            margin: 20px;
+            padding: 15px;
+            background-color: gainsboro;
+            border-radius: 10px;
+        }
+        img {
+            height: 250px;
+            width: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        .textContainer {
+            flex: 1;
+        }
+        li {
+            margin: 8px 0;
+        }
+        @media(max-width: 650px) {
+            #container {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Recipe Application</h1>
+    <script>
+        let body = document.querySelector("body");
+        fetch("https://dummyjson.com/recipes")
+            .then(response => response.json())
+            .then(data => {
+                console.log(data.recipes);
+                data.recipes.forEach(recipe => {
+                    let container = document.createElement("div");
+                    let image = document.createElement("img");
+                    let textContainer = document.createElement("div");
+                    let title = document.createElement("h2");
+                    let mealTypeElement = document.createElement("h3");
+                    let instructionsHeading = document.createElement("h3");
+                    let list = document.createElement("ol");
+                    container.setAttribute("id", "container");
+                    textContainer.setAttribute("class", "textContainer");
+                    image.src = recipe.image;
+                    image.alt = recipe.name;
+                    title.textContent = recipe.name;
+                    mealTypeElement.textContent =
+                        "Meal Type: " + recipe.mealType.join(", ");
+                    instructionsHeading.textContent = "Instructions:";
+
+                    recipe.instructions.forEach(instruction => {
+                        let listItem = document.createElement("li");
+                        listItem.textContent = instruction;
+                        list.appendChild(listItem);
+                    });
+                    textContainer.appendChild(title);
+                    textContainer.appendChild(mealTypeElement);
+                    textContainer.appendChild(instructionsHeading);
+                    textContainer.appendChild(list);
+                    container.appendChild(image);
+                    container.appendChild(textContainer);
+                    body.appendChild(container);
+                });
+            })
+            .catch(error => {
+                console.log("Error:", error);
+                body.append("Unable to load recipes. Please try again.");
+            });
+
+    </script>
+
+</body>
+
+</html>

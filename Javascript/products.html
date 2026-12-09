@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Store</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            color: darkblue;
+            margin-bottom: 30px;
+        }
+        #products {
+            display: flex;
+            flex-direction: column;
+        }
+        .container {
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            gap: 30px;
+            border: 2px solid black;
+            margin: 20px;
+            padding: 20px;
+            background-color: gainsboro;
+            border-radius: 10px;
+        }
+        .product-image {
+            width: 220px;
+            height: 220px;
+            object-fit: contain;
+            background-color: white;
+            border-radius: 10px;
+            padding: 10px;
+        }
+        .textContainer {
+            flex: 1;
+        }
+        .textContainer h2 {
+            color: darkblue;
+            margin-top: 0;
+        }
+        .textContainer p {
+            margin: 10px 0;
+            line-height: 1.5;
+        }
+        .price {
+            color: green;
+            font-weight: bold;
+            font-size: 20px;
+        }
+        .discount {
+            color: red;
+            font-weight: bold;
+        }
+        .rating {
+            color: #b8860b;
+            font-weight: bold;
+        }
+        @media(max-width: 650px) {
+            .container {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .product-image {
+                width: 100%;
+                height: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Product Store</h1>
+    <div id="products"></div>
+    <script>
+        // Select products container
+        let productsContainer = document.getElementById("products");
+        // Fetch product data from API
+        fetch("https://dummyjson.com/products")
+            .then(response => response.json())
+            .then(data => {
+                let products = data.products;
+                console.log(products);
+                // Loop through all products
+                products.forEach(product => {
+                    // Create HTML elements
+                    let container = document.createElement("div");
+                    let image = document.createElement("img");
+                    let textContainer = document.createElement("div");
+                    let title = document.createElement("h2");
+                    let description = document.createElement("p");
+                    let rating = document.createElement("p");
+                    let discount = document.createElement("p");
+                    let price = document.createElement("p");
+                    let category = document.createElement("p");
+                    let brand = document.createElement("p");
+                    
+                    // Add CSS classes
+                    container.setAttribute("class", "container");
+                    image.setAttribute("class", "product-image");
+                    textContainer.setAttribute("class", "textContainer");
+                    // Set product image
+                    image.src = product.thumbnail;
+                    image.alt = product.title;
+                    // Set product details
+                    title.textContent = product.title;
+                    description.textContent =
+                        "Description: " + product.description;
+                    rating.textContent =
+                        "Rating: " + product.rating + " / 5";
+                    rating.setAttribute("class", "rating");
+                    discount.textContent =
+                        "Discount Percentage: " +
+                        product.discountPercentage + "%";
+                    discount.setAttribute("class", "discount");
+                    price.textContent =
+                        "Product Price: $" + product.price;
+                    price.setAttribute("class", "price");
+                    category.textContent =
+                        "Category: " + product.category;
+                    brand.textContent =
+                        "Brand: " + (product.brand || "Not Available");
+                    
+                    // Add details to text container
+                    textContainer.appendChild(title);
+                    textContainer.appendChild(description);
+                    textContainer.appendChild(rating);
+                    textContainer.appendChild(discount);
+                    textContainer.appendChild(price);
+                    textContainer.appendChild(category);
+                    textContainer.appendChild(brand);
+                    // Add image and details to main container
+                    container.appendChild(image);
+                    container.appendChild(textContainer);
+                    // Add product container to webpage
+                    productsContainer.appendChild(container);
+                });
+            })
+            .catch(error => {
+                console.log("Error:", error);
+                productsContainer.textContent =
+                    "Unable to load products. Please try again.";
+            });
+    </script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Testing</title>
+</head>
+<body>
+    <h1>Fetch API Testing</h1>
+    <p>Open the browser console to see the product data.</p>
+    <script>
+        fetch("https://dummyjson.com/products")
+            .then(response => response.json())
+            .then(data => {
+                console.log(data);
+                console.log(data.products);
+            })
+            .catch(error => {
+                console.log("Error:", error);
+            });
+    </script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Query Selector</title>
+    <style>
+        
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        input[type="text"] {
+            width: 20%;
+            align: center;
+            padding: 10px;
+            margin-bottom: 20px;
+            
+            font-size: 16px;
+            background-color: #c3c7a4;
+        }
+        ol {
+            list-style-type: decimal;
+            padding-left: 20px;
+            background-color: rgb(180, 248, 196);
+        }
+        li {
+            border: 1px solid #2d2b2b;
+            padding: 10px;
+           
+        }
+    </style>
+</head>
+<body>
+    <h1 align="center">SKILLS</h1>
+    <input type="text" id="searchInput" placeholder="Search skills...">
+    <ol>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>React</li>
+        <li>Node.js</li>
+        <li>Express.js</li>
+        <li>MongoDB</li>
+        <li>Python</li>
+        <li>MySQL</li>
+        <li>Git</li>
+    </ol>
+    <script>
+        const searchInput = document.getElementById('searchInput');
+        const skillsList = document.querySelectorAll('ol li');
+
+        searchInput.addEventListener('keyup', function() {
+            const filter = searchInput.value.toLowerCase();
+            console.log(filter);
+            skillsList.forEach((skill) => {
+                const text = skill.textContent.toLowerCase();
+                if (text.includes(filter)) {
+                    skill.style.display = '';
+                } else {
+                    skill.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
