@@ -1,0 +1,1 @@
+{"version":3,"file":"Storage.d.ts","sourceRoot":"","sources":["../../src/generics/Storage.ts"],"names":[],"mappings":"AAAA,qBAAa,OAAO,CAAC,CAAC;IAClB,OAAO,CAAC,KAAK,CAAW;IACxB,OAAO,CAAC,IAAI,EAAE,CAAC,GAAG,IAAI,CAErB;IAED,OAAO,CAAC,KAAK,EAAE,MAAM,GAAG,CAAC,CAUxB;IAED,WAAW,IAAI,CAAC,EAAE,CAEjB;CACJ"}
