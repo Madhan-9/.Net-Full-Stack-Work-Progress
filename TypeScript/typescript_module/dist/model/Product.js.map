@@ -1,0 +1,1 @@
+{"version":3,"file":"Product.js","sourceRoot":"","sources":["../../src/model/Product.ts"],"names":[],"mappings":"AACA,MAAM,OAAO,OAAO;IAEhB,YAAsB,cAA0B;QAC5C,IAAI,CAAC,cAAc,GAAG,cAAc,CAAC;IACzC,CAAC;IACD,WAAW;QACP,OAAO,IAAI,CAAC,cAAc,CAAC;IAC/B,CAAC;CACJ"}
