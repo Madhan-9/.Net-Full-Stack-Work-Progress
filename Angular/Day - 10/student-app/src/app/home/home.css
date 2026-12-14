@@ -1,0 +1,33 @@
+.home {
+    padding: 50px 20px;
+    text-align: center;
+    min-height: 400px;
+    background-color: #eaf3ff;
+}
+
+.welcome h1 {
+    color: #183b66;
+    font-size: 36px;
+}
+
+.welcome h2 {
+    color: #2563a6;
+}
+
+.welcome p {
+    color: #444;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+
+
+.about h2 {
+    color: #183b66;
+}
+
+.about ul {
+    display: inline-block;
+    text-align: left;
+    line-height: 2;
+}

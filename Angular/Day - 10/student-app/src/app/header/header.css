@@ -1,0 +1,23 @@
+.header {
+    background-color: #183b66;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header h1 {
+    margin: 0;
+}
+.header nav {
+    display: flex;
+    gap: 25px;
+}
+.header a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+.header a:hover {
+    color: #ffd166;
+}
