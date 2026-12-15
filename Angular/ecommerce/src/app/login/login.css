@@ -1,0 +1,67 @@
+/* Common styles for Registration, Login and Home pages */
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+.register-page {
+    background-color: lightblue;
+}
+
+.login-page {
+    background-color: lightyellow;
+}
+
+.home-page {
+    background-color: lightgreen;
+}
+
+.container {
+    background: white;
+    width: 350px;
+    max-width: 90%;
+    margin: 100px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+.home-page .container {
+    width: 400px;
+    margin-top: 120px;
+    padding: 30px;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    box-sizing: border-box;
+}
+
+button {
+    padding: 10px 25px;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.register-page button {
+    background: blue;
+}
+
+.login-page button {
+    background: green;
+}
+
+.home-page button {
+    padding: 12px 30px;
+    background: red;
+}
+
+a {
+    color: blue;
+}
