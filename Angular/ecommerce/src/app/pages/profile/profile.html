@@ -1,0 +1,14 @@
+<div class="container">
+  <div class="sub-container">
+    <ol>
+      <li> <a routerLink="/profile/settings">Settings</a></li>
+      <li> <a routerLink="/profile/privacy">Privacy & Security </a></li>
+      <li> <a routerLink="/profile/themes">Themes</a></li>
+      <li> <a (click)="logout()">Logout</a></li>
+    </ol>
+  </div>
+  <div class="sub-container">
+    <router-outlet></router-outlet>
+  </div>
+
+</div>
