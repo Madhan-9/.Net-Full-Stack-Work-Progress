@@ -1,0 +1,9 @@
+  footer {
+      background: linear-gradient(rgb(13, 189, 216),rgb(78, 78, 225));
+      color: #000000;
+      padding: 18px 30px;
+
+      text-align: center;
+
+      border:2px solid rgb(10, 153, 197);
+    }

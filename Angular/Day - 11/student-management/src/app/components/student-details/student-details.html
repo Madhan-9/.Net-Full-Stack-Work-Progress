@@ -1,0 +1,25 @@
+<section class="details" *ngIf="student; else notFound">
+
+  <h1>Student Details</h1>
+
+  <img [src]="student.profilePic" alt="Student">
+
+  <h2>{{ student.name }}</h2>
+
+  <p><b>Student ID:</b> {{ student.id }}</p>
+
+  <p><b>Roll Number:</b> {{ student.rollNo }}</p>
+
+  <p><b>Department:</b> {{ student.department }}</p>
+
+  <p><b>Email:</b> {{ student.email }}</p>
+
+  <p><b>Phone:</b> {{ student.phone }}</p>
+
+  <p><b>Address:</b> {{ student.address }}</p>
+
+</section>
+
+<ng-template #notFound>
+  <h2>Student Not Found!</h2>
+</ng-template>

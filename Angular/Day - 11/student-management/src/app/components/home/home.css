@@ -1,0 +1,13 @@
+.home {
+      text-align: center;
+      padding: 200px 20px;
+      background-color: antiquewhite;
+    }
+
+    h1 {
+      color: #000000;
+    }
+
+    p {
+      font-size: 18px;
+    }

@@ -1,0 +1,31 @@
+ .card {
+      background: rgb(206, 232, 212);
+      padding: 20px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 3px 10px #0002;
+    }
+
+    img {
+      width: 100px;
+      height: 100px;
+      border-radius: 20%;
+      object-fit:cover;
+    }
+
+    h3 {
+      color: #1465c1;
+    }
+
+    button {
+      background: #365a84;
+      color: white;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #f39c12;
+    }

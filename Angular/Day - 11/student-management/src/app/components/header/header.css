@@ -1,0 +1,26 @@
+  header {
+       background: linear-gradient(rgb(13, 189, 216),rgb(78, 78, 225));
+      color: #0e0d0d;
+      padding: 18px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      border:2px solid rgb(10, 153, 197);
+    }
+
+    nav {
+      display: flex;
+      gap: 25px;
+    }
+
+    a {
+      color: rgb(17, 17, 17);
+      text-decoration:none;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    a:hover {
+      color: #1354d5;
+    }
