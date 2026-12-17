@@ -1,0 +1,12 @@
+.navbar-brand {
+  font-weight: bold;
+}
+
+.nav-link {
+  color: white;
+  margin-left: 10px;
+}
+
+.nav-link:hover {
+  color: #ffc107;
+}
