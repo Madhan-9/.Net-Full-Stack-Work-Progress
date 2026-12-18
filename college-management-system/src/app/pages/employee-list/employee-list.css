@@ -1,0 +1,13 @@
+.isAdmin {
+  color:red;
+  background-color: burlywood;
+}
+.isUser {
+  color:purple;
+  background-color: aqua;
+}
+
+.titleStylings {
+  text-align: center;
+  
+}

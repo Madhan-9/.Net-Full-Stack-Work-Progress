@@ -1,0 +1,81 @@
+<h1 class="fst-italic text-center fw-bold bg-danger">Courses List</h1>
+<div class="container p-5">
+  <table class="table">
+    <thead>
+      <tr>
+        <th class="bg-primary text-light border-danger text-center">Id</th>
+        <th class="bg-primary text-light border-danger text-center">Course Name</th>
+        <th class="bg-primary text-light border-danger text-center">Category</th>
+        <th class="bg-primary text-light border-danger text-center">Course Details</th>
+        <th class="bg-primary text-light border-danger text-center">Fees</th>
+        <th class="bg-primary text-light border-danger text-center">Start Date</th>
+        <th class="bg-primary text-light border-danger text-center">Duration</th>
+        <th class="bg-primary text-light border-danger text-center">Skills</th>
+        <th class="bg-primary text-light border-danger text-center">Rating</th>
+        <th class="bg-primary text-light border-danger text-center">Mode</th>
+          <th class="bg-primary text-light border-danger text-center">Status</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for(index of allCourses;track index) {
+            <tr [ngSwitch]="index.fees <= 5000 ? 'Low' : index.fees <= 10000 ? 'Medium' : 'High'">
+            
+              <ng-container *ngSwitchCase="'Low'">
+          <td class="bg-success-subtle border border-black text-center">{{index.id}}</td>
+          <td class="bg-success-subtle border border-black text-center">{{index.courseName}}</td>
+          <td class="bg-success-subtle border border-black text-center">{{index.category}}</td>
+          <td class="bg-success-subtle border border-black text-center">{{index.courseDetails}}</td>
+          <td class="bg-success-subtle border border-black text-center">{{index.fees}}</td>
+          <td class="bg-success-subtle border border-black text-center">{{index.startDate}}</td>
+          <td class="bg-success-subtle border border-black text-center">{{index.duration}}</td>
+          <td class="bg-success-subtle border border-black text-center">{{index.skills}}</td>
+          <td class="bg-success-subtle border border-black text-center">{{index.rating}}</td>
+          <td class="bg-success-subtle border border-black text-center">{{index.mode}}</td>
+          <td class="bg-success-subtle border border-black text-center">
+            <button class="btn btn-primary">Enroll</button>
+            <button class="btn btn-danger mx-2">Not</button>
+          </td>
+        </ng-container>
+
+
+        <ng-container *ngSwitchCase="'Medium'">
+        <td class="bg-danger-subtle border border-black text-center">{{index.id}}</td>
+        <td class="bg-danger-subtle border border-black text-center">{{index.courseName}}</td>
+        <td class="bg-danger-subtle border border-black text-center">{{index.category}}</td>
+        <td class="bg-danger-subtle border border-black text-center">{{index.courseDetails}}</td>
+        <td class="bg-danger-subtle border border-black text-center">{{index.fees}}</td>
+        <td class="bg-danger-subtle border border-black text-center">{{index.startDate}}</td>
+        <td class="bg-danger-subtle border border-black text-center">{{index.duration}}</td>
+        <td class="bg-danger-subtle border border-black text-center">{{index.skills}}</td>
+        <td class="bg-danger-subtle border border-black text-center">{{index.rating}}</td>
+        <td class="bg-danger-subtle border border-black text-center">{{index.mode}}</td>
+      <td class="bg-success-subtle border border-black text-center">
+        <button class="btn btn-primary">Enroll</button>
+        <button class="btn btn-danger mx-2">Not</button>
+      </td>
+        </ng-container>
+
+        <ng-container *ngSwitchCase="'High'">
+        <td class="bg-info-subtle border border-black text-center">{{index.id}}</td>
+        <td class="bg-info-subtle border border-black text-center">{{index.courseName}}</td>
+        <td class="bg-info-subtle border border-black text-center">{{index.category}}</td>
+        <td class="bg-info-subtle border border-black text-center">{{index.courseDetails}}</td>
+        <td class="bg-info-subtle border border-black text-center">{{index.fees}}</td>
+        <td class="bg-info-subtle border border-black text-center">{{index.startDate}}</td>
+        <td class="bg-info-subtle border border-black text-center">{{index.duration}}</td>
+        <td class="bg-info-subtle border border-black text-center">{{index.skills}}</td>
+        <td class="bg-info-subtle border border-black text-center">{{index.rating}}</td>
+        <td class="bg-info-subtle border border-black text-center">{{index.mode}}</td>
+        <td class="bg-success-subtle border border-black text-center">
+          <button class="btn btn-primary">Enroll</button>
+          <button class="btn btn-danger mx-2">Not</button>
+        </td>
+        </ng-container>
+
+    
+      </tr>
+      }
+    
+    </tbody>
+    </table>
+    </div>
