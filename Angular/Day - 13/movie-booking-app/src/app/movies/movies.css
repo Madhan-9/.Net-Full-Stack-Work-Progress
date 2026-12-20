@@ -1,0 +1,12 @@
+
+h1 {
+  color: #212529;
+}
+
+.form-select {
+  cursor: pointer;
+}
+
+.alert {
+  border-radius: 8px;
+}

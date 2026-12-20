@@ -1,0 +1,33 @@
+
+.movie-poster {
+  height: 250px;
+  object-fit: cover;
+}
+
+.card {
+  transition: 0.3s ease;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.card-body {
+  padding: 15px;
+}
+
+.card-title {
+  min-height: 48px;
+}
+
+.progress {
+  height: 18px;
+}
+
+pre {
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-size: 11px;
+}
+
+details {
+  font-size: 13px;
+}
