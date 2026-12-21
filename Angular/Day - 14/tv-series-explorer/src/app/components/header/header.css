@@ -1,0 +1,29 @@
+
+.hbo-navbar {
+  background: linear-gradient(90deg, #080817, #211044);
+  padding: 15px 0;
+  border-bottom: 1px solid #39305e;
+}
+
+.hbo-logo {
+  font-size: 25px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  color: white !important;
+}
+
+.hbo-logo span {
+  color: #a78bfa;
+}
+
+.navbar-nav .nav-link {
+  color: #d4d4e5;
+  font-weight: 600;
+  margin-left: 20px;
+  transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: #a78bfa;
+}

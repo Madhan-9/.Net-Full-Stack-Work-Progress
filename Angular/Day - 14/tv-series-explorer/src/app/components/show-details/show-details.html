@@ -1,0 +1,129 @@
+<section class="container py-5">
+
+  @if (loading) {
+
+  <div class="text-center py-5">
+
+    <div class="spinner-border text-danger"></div>
+
+    <p class="text-white mt-3">
+      Loading Show Details...
+    </p>
+
+  </div>
+
+  }
+
+  @else if (errorMessage) {
+
+  <div class="alert alert-danger">
+    {{ errorMessage }}
+  </div>
+
+  }
+
+  @else if (show) {
+
+  <div class="row g-4 align-items-start">
+
+    <!-- Show Image -->
+    <div class="col-lg-4 col-md-5">
+
+      <img [src]="show.image?.original || show.image?.medium || 'https://placehold.co/400x600/222/fff?text=No+Image'"
+        [alt]="show.name" class="img-fluid details-poster">
+
+    </div>
+
+    <!-- Show Information -->
+    <div class="col-lg-8 col-md-7">
+
+      <h1 class="text-white fw-bold display-5">
+        {{ show.name }}
+      </h1>
+
+      <div class="d-flex flex-wrap gap-2 my-3">
+
+        <span class="badge bg-danger">
+          {{ show.status | showStatus }}
+        </span>
+
+        <span class="badge bg-secondary">
+          {{ show.language || 'Language unavailable' }}
+        </span>
+
+      </div>
+
+      <h5 class="text-white">About this Series</h5>
+
+      <p class="details-description">
+        {{ show.summary | shortDescription:1000 }}
+      </p>
+
+      <div class="details-info mt-4">
+
+        <p>
+          <strong>Genres:</strong>
+          {{ show.genres | genreFormat }}
+        </p>
+
+        <p>
+          <strong>Rating:</strong>
+          {{ show.rating?.average ?? 'Not Rated' }}
+          ({{ (show.rating?.average ?? null) | ratingStatus }})
+        </p>
+
+        <p>
+          <strong>Runtime:</strong>
+          {{ runtime | runtimeFormat }}
+        </p>
+
+        <p>
+          <strong>Premiered:</strong>
+          {{ show.premiered ? (show.premiered | date:'dd MMMM yyyy') : 'Not Available' }}
+        </p>
+
+        <p>
+          <strong>Status:</strong>
+          {{ show.status | showStatus }}
+        </p>
+
+        <p>
+          <strong>Language:</strong>
+          {{ show.language || 'Not Available' }}
+        </p>
+
+      </div>
+
+      <div class="d-flex flex-wrap gap-3 mt-4">
+
+        <a [routerLink]="['/shows', show.id, 'episodes']" class="btn btn-danger btn-lg">
+
+          <i class="bi bi-play-circle me-2"></i>
+          View Episodes
+
+        </a>
+
+        @if (show.officialSite) {
+
+        <a [href]="show.officialSite" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-lg">
+
+          Official Website
+          <i class="bi bi-box-arrow-up-right ms-2"></i>
+
+        </a>
+
+        }
+
+        <a routerLink="/shows" class="btn btn-outline-secondary btn-lg">
+          Back to Shows
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  }
+
+</section>

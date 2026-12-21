@@ -1,0 +1,32 @@
+
+.show-details-container {
+  padding-top: 45px;
+  padding-bottom: 45px;
+}
+
+.detail-poster {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.detail-content {
+  background: #17172e;
+  border: 1px solid #302c50;
+  border-radius: 15px;
+  padding: 30px;
+}
+
+.detail-content h1 {
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.detail-content p {
+  line-height: 1.8;
+}
+
+.detail-content strong {
+  color: #a78bfa;
+}

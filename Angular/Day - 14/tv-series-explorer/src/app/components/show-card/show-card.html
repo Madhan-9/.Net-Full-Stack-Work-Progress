@@ -1,0 +1,55 @@
+<div class="card show-card h-100">
+
+  <div class="poster-container">
+
+    <img [src]="show.image?.medium || 'https://placehold.co/300x450/222/fff?text=No+Image'" [alt]="show.name"
+      class="card-img-top show-poster">
+
+    <div class="poster-overlay">
+      <a [routerLink]="['/shows', show.id]" class="btn btn-danger">
+        <i class="bi bi-play-fill"></i>
+        View Details
+      </a>
+    </div>
+
+  </div>
+
+  <div class="card-body">
+
+    <h5 class="card-title text-white fw-bold">
+      {{ show.name }}
+    </h5>
+
+    <p class="show-meta">
+      {{ show.language || 'Language unavailable' }}
+    </p>
+
+    <p class="show-meta">
+      <i class="bi bi-star-fill text-warning"></i>
+      {{ show.rating?.average ?? 'Not Rated' }}
+      <span class="text-secondary">|</span>
+      {{ (show.rating?.average ?? null) | ratingStatus }}
+    </p>
+
+    <p class="show-meta">
+      <i class="bi bi-clock"></i>
+      {{ runtime | runtimeFormat }}
+    </p>
+
+    <p class="show-meta">
+      {{ show.genres | genreFormat }}
+    </p>
+
+    <p class="show-meta">
+      <span class="badge bg-danger">
+        {{ show.status | showStatus }}
+      </span>
+    </p>
+
+    <p class="card-description">
+      {{ show.summary | shortDescription:100 }}
+    </p>
+
+  </div>
+
+</div>

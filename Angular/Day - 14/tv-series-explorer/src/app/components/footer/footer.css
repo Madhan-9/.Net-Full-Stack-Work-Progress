@@ -1,0 +1,26 @@
+
+.hbo-footer {
+  background: #080817;
+  border-top: 1px solid #302c50;
+}
+
+.footer-logo {
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.footer-logo span {
+  color: #a78bfa;
+}
+
+.hbo-footer p {
+  color: #aaaac0;
+}
+
+.hbo-footer a {
+  color: #a78bfa;
+}
+
+.hbo-footer a:hover {
+  color: #ffffff;
+}

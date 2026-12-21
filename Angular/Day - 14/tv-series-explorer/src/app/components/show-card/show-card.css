@@ -1,0 +1,40 @@
+
+.show-card {
+  height: 100%;
+  overflow: hidden;
+  background: #17172e;
+  border: 1px solid #302c50;
+  border-radius: 12px;
+  transition: 0.3s ease;
+}
+
+.show-card:hover {
+  transform: translateY(-7px);
+  border-color: #9061e8;
+  box-shadow: 0 10px 25px rgba(89, 45, 160, 0.3);
+}
+
+.show-poster {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  background: #211044;
+}
+
+.show-card .card-body {
+  padding: 18px;
+}
+
+.show-card .card-title {
+  font-size: 19px;
+  font-weight: bold;
+}
+
+.show-card .card-text {
+  color: #c5c5d5;
+}
+
+.show-card .btn {
+  border-radius: 20px;
+  font-weight: 600;
+}

@@ -1,0 +1,110 @@
+
+/* HBO Max-inspired global theme */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: #080817;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #080817, #11102b);
+}
+
+.main-content {
+  min-height: 75vh;
+  background: transparent;
+}
+
+h1, h2, h3, h4, h5 {
+  color: #ffffff;
+}
+
+p {
+  color: #c5c5d5;
+}
+
+a {
+  text-decoration: none;
+}
+
+.btn-primary,
+.btn-danger {
+  background: linear-gradient(90deg, #5425a8, #2563eb);
+  border: none;
+  color: white;
+}
+
+.btn-primary:hover,
+.btn-danger:hover {
+  background: linear-gradient(90deg, #7139d2, #3978f5);
+  color: white;
+}
+
+.text-danger {
+  color: #a78bfa !important;
+}
+
+.form-control,
+.form-select {
+  background-color: #17172e;
+  color: white;
+  border: 1px solid #39365b;
+}
+
+.form-control:focus,
+.form-select:focus {
+  background-color: #17172e;
+  color: white;
+  border-color: #9061e8;
+  box-shadow: 0 0 0 0.2rem rgba(144, 97, 232, 0.2);
+}
+
+.form-control::placeholder {
+  color: #9999ad;
+}
+
+.form-select option {
+  background: #17172e;
+  color: white;
+}
+
+.card {
+  background-color: #17172e;
+  color: white;
+  border: 1px solid #302c50;
+}
+
+.badge {
+  font-weight: 500;
+}
+
+.spinner-border {
+  color: #a78bfa;
+}
+
+footer {
+  background: #080817;
+  border-top: 1px solid #302c50;
+}
+
+@media (max-width: 576px) {
+  .home-hero {
+    min-height: 65vh;
+  }
+
+  .home-hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .show-poster {
+    height: 240px;
+  }
+}

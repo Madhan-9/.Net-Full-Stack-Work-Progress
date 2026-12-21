@@ -1,0 +1,141 @@
+<section class="container-fluid px-4 py-5">
+
+  <div class="d-flex flex-wrap justify-content-between align-items-center mb-4">
+
+    <div>
+      <h1 class="text-white fw-bold">
+        Episodes
+      </h1>
+
+      <p class="text-secondary">
+        Explore all episodes of this TV series.
+      </p>
+    </div>
+
+    <a [routerLink]="['/shows', showId]" class="btn btn-outline-light">
+      <i class="bi bi-arrow-left me-2"></i>
+      Back to Show Details
+    </a>
+
+  </div>
+
+  <!-- Season Filter -->
+  <div class="row mb-4">
+
+    <div class="col-md-4 col-lg-3">
+
+      <label class="text-white mb-2">
+        Filter by Season
+      </label>
+
+      <select class="form-select" [(ngModel)]="selectedSeason">
+
+        <option value="">All Seasons</option>
+
+        @for (season of seasons; track season) {
+        <option [value]="season">
+          Season {{ season }}
+        </option>
+        }
+
+      </select>
+
+    </div>
+
+  </div>
+
+  @if (loading) {
+
+  <div class="text-center py-5">
+
+    <div class="spinner-border text-danger"></div>
+
+    <p class="text-white mt-3">
+      Loading Episodes...
+    </p>
+
+  </div>
+
+  }
+
+  @else if (errorMessage) {
+
+  <div class="alert alert-danger">
+    {{ errorMessage }}
+  </div>
+
+  }
+
+  @else if (filteredEpisodes.length > 0) {
+
+  <div class="row g-4">
+
+    @for (episode of filteredEpisodes; track episode.id) {
+
+    <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+
+      <div class="card episode-card h-100">
+
+        <img [src]="episode.image?.medium || 'https://placehold.co/400x225/222/fff?text=No+Image'" [alt]="episode.name"
+          class="episode-image">
+
+        <div class="card-body">
+
+          <h5 class="text-white fw-bold">
+            {{ episode.name }}
+          </h5>
+
+          <span class="badge bg-danger">
+            Season {{ episode.season }}
+          </span>
+
+          <span class="badge bg-secondary ms-2">
+            Episode {{ episode.number ?? 'N/A' }}
+          </span>
+
+          <p class="episode-meta mt-3">
+            <i class="bi bi-clock"></i>
+            {{ episode.runtime | runtimeFormat }}
+          </p>
+
+          <p class="episode-meta">
+            <i class="bi bi-calendar"></i>
+
+            {{ episode.airdate ? (episode.airdate | date:'dd MMM yyyy') : 'Air date unavailable' }}
+          </p>
+
+          <p class="episode-description">
+            {{ episode.summary | shortDescription:150 }}
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    }
+
+  </div>
+
+  }
+
+  @else {
+
+  <div class="text-center py-5">
+
+    <i class="bi bi-film display-3 text-secondary"></i>
+
+    <h3 class="text-white mt-3">
+      No Episodes Found
+    </h3>
+
+    <p class="text-secondary">
+      No episodes are available for this season.
+    </p>
+
+  </div>
+
+  }
+
+</section>
