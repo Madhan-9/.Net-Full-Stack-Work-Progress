@@ -1,0 +1,60 @@
+<div class="container py-5">
+
+  <div class="row align-items-center g-4">
+
+    <div class="col-lg-6">
+
+      <h1 class="text-primary fw-bold">
+        Welcome to {{ hospitalName }}
+      </h1>
+
+      <p class="lead mt-3">
+        {{ description }}
+      </p>
+
+      <button class="btn btn-primary btn-lg mt-3" (click)="bookAppointment()">
+
+        <i class="bi bi-calendar-check"></i>
+        Book Appointment
+
+      </button>
+
+    </div>
+
+    <div class="col-lg-6">
+
+      <img [src]="hospitalImage" alt="Hospital building" class="img-fluid rounded shadow">
+
+    </div>
+
+  </div>
+
+  <div class="row text-center mt-5 g-3">
+
+    <div class="col-md-4">
+      <div class="card p-4 h-100">
+        <i class="bi bi-person-badge fs-1 text-primary"></i>
+        <h5 class="mt-2">Experienced Doctors</h5>
+        <p>Qualified medical professionals.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card p-4 h-100">
+        <i class="bi bi-heart-pulse fs-1 text-primary"></i>
+        <h5 class="mt-2">Quality Healthcare</h5>
+        <p>Patient-focused medical services.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card p-4 h-100">
+        <i class="bi bi-calendar2-check fs-1 text-primary"></i>
+        <h5 class="mt-2">Easy Booking</h5>
+        <p>Book your appointment conveniently.</p>
+      </div>
+    </div>
+
+  </div>
+
+</div>

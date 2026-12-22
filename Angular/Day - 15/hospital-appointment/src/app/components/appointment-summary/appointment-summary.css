@@ -1,0 +1,15 @@
+
+.summary-card {
+  border: none;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.summary-card:hover {
+  transform: translateY(-4px);
+}
+
+.summary-card h2 {
+  font-weight: bold;
+  margin-top: 10px;
+}

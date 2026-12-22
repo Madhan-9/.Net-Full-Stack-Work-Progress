@@ -1,0 +1,41 @@
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f7fb;
+  color: #212529;
+}
+
+.main-content {
+  min-height: 75vh;
+}
+
+.card {
+  border-radius: 10px;
+}
+
+.btn {
+  font-weight: 500;
+}
+
+@media (max-width: 576px) {
+
+  .container {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  .card-body {
+    padding: 15px;
+  }
+
+}

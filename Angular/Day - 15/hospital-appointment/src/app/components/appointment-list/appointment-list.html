@@ -1,0 +1,65 @@
+<div class="card shadow-sm">
+
+  <div class="card-header bg-primary text-white">
+    <h4 class="mb-0">
+      <i class="bi bi-list-check"></i>
+      Appointment List
+    </h4>
+  </div>
+
+  <div class="card-body">
+
+    <div class="row g-3 mb-4">
+
+      <div class="col-md-6">
+
+        <input type="text" class="form-control" placeholder="Search patient name..." [(ngModel)]="searchText">
+
+      </div>
+
+      <div class="col-md-6">
+
+        <select class="form-select" [(ngModel)]="selectedDepartment">
+
+          <option value="">All Departments</option>
+
+          @for (dept of departments; track dept) {
+          <option [value]="dept">
+            {{ dept }}
+          </option>
+          }
+
+        </select>
+
+      </div>
+
+    </div>
+
+    @if (filteredAppointments.length > 0) {
+
+    <div class="row">
+
+      @for (item of filteredAppointments; track item.id) {
+
+      <div class="col-lg-6">
+
+        <app-appointment-card [appointment]="item" (cancelAppointment)="onCancel($event)">
+        </app-appointment-card>
+
+      </div>
+
+      }
+
+    </div>
+
+    } @else {
+
+    <div class="alert alert-warning text-center">
+      <i class="bi bi-exclamation-circle"></i>
+      No Appointments Found
+    </div>
+
+    }
+
+  </div>
+</div>

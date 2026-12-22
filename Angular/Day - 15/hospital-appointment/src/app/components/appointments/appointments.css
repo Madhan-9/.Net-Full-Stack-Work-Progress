@@ -1,0 +1,14 @@
+
+.container {
+  max-width: 1200px;
+}
+
+h2 {
+  font-size: 30px;
+}
+
+@media (max-width: 576px) {
+  h2 {
+    font-size: 23px;
+  }
+}
