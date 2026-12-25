@@ -1,1 +1,331 @@
-<p>application-details works!</p>
+<div class="container">
+
+  <div *ngIf="application; else notFound">
+
+    <div class="d-flex justify-content-between align-items-center flex-wrap mb-4">
+
+      <div>
+        <h2 class="fw-bold text-primary">
+          Application Details
+        </h2>
+
+        <p class="text-secondary">
+          Complete information about the applicant.
+        </p>
+      </div>
+
+      <a routerLink="/applications" class="btn btn-outline-primary">
+        <i class="bi bi-arrow-left me-2"></i>
+        Back to Applications
+      </a>
+
+    </div>
+
+    <!-- PERSONAL INFORMATION -->
+    <div class="card shadow-sm mb-4">
+
+      <div class="card-header bg-primary text-white">
+        <h5 class="mb-0">Personal Information</h5>
+      </div>
+
+      <div class="card-body">
+
+        <div class="row g-3">
+
+          <div class="col-md-6">
+            <strong>Application ID:</strong>
+            <p>{{ application.id }}</p>
+          </div>
+
+          <div class="col-md-6">
+            <strong>Full Name:</strong>
+            <p>{{ application.personalInformation.fullName | titlecase }}</p>
+          </div>
+
+          <div class="col-md-6">
+            <strong>Email:</strong>
+            <p>{{ application.personalInformation.email }}</p>
+          </div>
+
+          <div class="col-md-6">
+            <strong>Phone:</strong>
+            <p>{{ application.personalInformation.phone }}</p>
+          </div>
+
+          <div class="col-md-6">
+            <strong>Date of Birth:</strong>
+            <p>{{ application.personalInformation.dateOfBirth | date:'dd MMM yyyy' }}</p>
+          </div>
+
+          <div class="col-md-6">
+            <strong>Gender:</strong>
+            <p>{{ application.personalInformation.gender }}</p>
+          </div>
+
+          <div class="col-md-6">
+            <strong>Address:</strong>
+            <p>{{ application.personalInformation.address }}</p>
+          </div>
+
+          <div class="col-md-6">
+            <strong>City:</strong>
+            <p>{{ application.personalInformation.city }}</p>
+          </div>
+
+          <div class="col-md-6">
+            <strong>PIN Code:</strong>
+            <p>{{ application.personalInformation.pinCode }}</p>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+
+    <!-- EDUCATIONAL INFORMATION -->
+    <div class="card shadow-sm mb-4">
+
+      <div class="card-header bg-primary text-white">
+        <h5 class="mb-0">Educational Information</h5>
+      </div>
+
+      <div class="card-body">
+
+        <div class="row g-3">
+
+          <div class="col-md-6">
+            <strong>Qualification:</strong>
+            <p>{{ application.educationalInformation.qualification }}</p>
+          </div>
+
+          <div class="col-md-6">
+            <strong>Specialization:</strong>
+            <p>{{ application.educationalInformation.specialization }}</p>
+          </div>
+
+          <div class="col-md-6">
+            <strong>College:</strong>
+            <p>{{ application.educationalInformation.collegeName }}</p>
+          </div>
+
+          <div class="col-md-6">
+            <strong>Graduation Year:</strong>
+            <p>{{ application.educationalInformation.graduationYear }}</p>
+          </div>
+
+          <div class="col-md-6">
+            <strong>Percentage:</strong>
+            <p>{{ application.educationalInformation.percentage }}%</p>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+
+    <!-- PROFESSIONAL INFORMATION -->
+    <div class="card shadow-sm mb-4">
+
+      <div class="card-header bg-primary text-white">
+        <h5 class="mb-0">Professional Information</h5>
+      </div>
+
+      <div class="card-body">
+
+        <div class="row g-3">
+
+          <div class="col-md-6">
+            <strong>Job Role:</strong>
+            <p>{{ application.professionalInformation.jobRole }}</p>
+          </div>
+
+          <div class="col-md-6">
+            <strong>Experience Type:</strong>
+            <p>{{ application.professionalInformation.experienceType }}</p>
+          </div>
+
+          <div class="col-md-6" *ngIf="application.professionalInformation.experienceType === 'Experienced'">
+
+            <strong>Years of Experience:</strong>
+
+            <p>{{ application.professionalInformation.yearsOfExperience }} years</p>
+
+          </div>
+
+          <div class="col-md-6" *ngIf="application.professionalInformation.experienceType === 'Experienced'">
+
+            <strong>Previous Company:</strong>
+
+            <p>{{ application.professionalInformation.previousCompany }}</p>
+
+          </div>
+
+          <div class="col-md-6">
+            <strong>Expected Salary:</strong>
+
+            <p>
+              {{ application.professionalInformation.expectedSalary | currency:'INR':'symbol':'1.0-0' }}
+            </p>
+          </div>
+
+          <div class="col-md-6">
+            <strong>Preferred Location:</strong>
+            <p>{{ application.professionalInformation.preferredLocation }}</p>
+          </div>
+
+          <div class="col-md-6" *ngIf="application.professionalInformation.experienceType === 'Experienced'">
+
+            <strong>Notice Period:</strong>
+
+            <p>{{ application.professionalInformation.noticePeriod }}</p>
+
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+
+    <!-- TECHNICAL SKILLS -->
+    <div class="card shadow-sm mb-4">
+
+      <div class="card-header bg-primary text-white">
+        <h5 class="mb-0">Technical Skills</h5>
+      </div>
+
+      <div class="card-body">
+
+        <p>
+          <strong>Skills:</strong>
+          {{ application.skills | skillList }}
+        </p>
+
+        <div class="table-responsive">
+
+          <table class="table table-bordered">
+
+            <thead class="table-light">
+              <tr>
+                <th>Skill Name</th>
+                <th>Proficiency</th>
+              </tr>
+            </thead>
+
+            <tbody>
+
+              <tr *ngFor="let skill of application.skills">
+
+                <td>{{ skill.skillName }}</td>
+
+                <td>
+                  <span class="badge bg-success">
+                    {{ skill.proficiency }}
+                  </span>
+                </td>
+
+              </tr>
+
+            </tbody>
+
+          </table>
+
+        </div>
+
+      </div>
+    </div>
+
+    <!-- PROJECT DETAILS -->
+    <div class="card shadow-sm mb-4">
+
+      <div class="card-header bg-primary text-white">
+        <h5 class="mb-0">Project Details</h5>
+      </div>
+
+      <div class="card-body">
+
+        <div *ngIf="application.projects.length > 0; else noProjects">
+
+          <div class="border rounded p-3 mb-3" *ngFor="let project of application.projects">
+
+            <h5>{{ project.projectTitle | titlecase }}</h5>
+
+            <p>
+              <strong>Technologies:</strong>
+              {{ project.technologiesUsed }}
+            </p>
+
+            <p>
+              <strong>Description:</strong>
+              {{ project.description }}
+            </p>
+
+            <p *ngIf="project.githubUrl">
+
+              <strong>GitHub:</strong>
+
+              <a [href]="project.githubUrl" target="_blank" rel="noopener noreferrer">
+                View Repository
+              </a>
+
+            </p>
+
+          </div>
+
+        </div>
+
+        <ng-template #noProjects>
+          <p class="text-secondary mb-0">
+            No projects added.
+          </p>
+        </ng-template>
+
+      </div>
+    </div>
+
+    <!-- ACCOUNT INFORMATION -->
+    <div class="card shadow-sm mb-4">
+
+      <div class="card-header bg-primary text-white">
+        <h5 class="mb-0">Account Information</h5>
+      </div>
+
+      <div class="card-body">
+
+        <strong>Username:</strong>
+
+        <p>{{ application.accountInformation.username }}</p>
+
+        <p class="text-success mb-0">
+          Password information is not stored or displayed.
+        </p>
+
+      </div>
+    </div>
+
+    <div class="text-center mb-5">
+
+      <a routerLink="/applications" class="btn btn-primary">
+        Back to Applications
+      </a>
+
+    </div>
+
+  </div>
+
+  <ng-template #notFound>
+
+    <div class="alert alert-warning text-center p-5">
+
+      <h4>Application Not Found</h4>
+
+      <p>The requested application does not exist.</p>
+
+      <a routerLink="/applications" class="btn btn-primary">
+        Back to Applications
+      </a>
+
+    </div>
+
+  </ng-template>
+
+</div>

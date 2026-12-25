@@ -1,0 +1,17 @@
+.table th {
+  white-space: nowrap;
+  font-size: 14px;
+}
+
+.table td {
+  font-size: 14px;
+}
+
+.table-responsive {
+  border-radius: 10px;
+}
+
+.card {
+  border: none;
+  border-radius: 12px;
+}

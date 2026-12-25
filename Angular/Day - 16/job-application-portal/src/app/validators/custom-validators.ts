@@ -48,12 +48,12 @@ export function passwordStrengthValidator(): ValidatorFn {
       lowercase: /[a-z]/.test(value),
       number: /[0-9]/.test(value),
       specialCharacter: /[^A-Za-z0-9\s]/.test(value),
-      whitespace: !/\s/.test(value)
+      noWhitespace: !/\s/.test(value)
     };
 
-    const valid = Object.values(errors).every(Boolean);
-
-    return valid ? null : { passwordStrength: errors };
+    return Object.values(errors).every(Boolean)
+      ? null
+      : { passwordStrength: errors };
   };
 }
 
@@ -80,7 +80,7 @@ export function minimumAgeValidator(minimumAge: number): ValidatorFn {
 
     if (!control.value) return null;
 
-    const dob = new Date(control.value);
+    const dob = new Date(control.value + 'T00:00:00');
     const today = new Date();
 
     if (isNaN(dob.getTime()) || dob > today) {

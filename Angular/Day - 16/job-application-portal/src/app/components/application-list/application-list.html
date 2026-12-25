@@ -1,1 +1,178 @@
-<p>application-list works!</p>
+<div class="container">
+
+  <div class="d-flex justify-content-between align-items-center flex-wrap mb-4">
+
+    <div>
+      <h2 class="fw-bold text-primary">
+        Submitted Applications
+      </h2>
+
+      <p class="text-secondary">
+        View and manage all job applications.
+      </p>
+    </div>
+
+    <a routerLink="/apply" class="btn btn-primary">
+      <i class="bi bi-plus-circle me-2"></i>
+      New Application
+    </a>
+
+  </div>
+
+  <!-- SEARCH AND FILTER -->
+  <div class="card shadow-sm mb-4">
+
+    <div class="card-body">
+
+      <div class="row g-3">
+
+        <div class="col-md-6">
+
+          <label class="form-label">Search Applicant</label>
+
+          <input type="text" class="form-control" placeholder="Search by applicant name" [formControl]="searchControl">
+
+        </div>
+
+        <div class="col-md-6">
+
+          <label class="form-label">Filter by Job Role</label>
+
+          <select class="form-select" [formControl]="roleControl">
+
+            <option value="">All Job Roles</option>
+
+            <option *ngFor="let role of availableRoles" [value]="role">
+              {{ role }}
+            </option>
+
+          </select>
+
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <!-- APPLICATION COUNT -->
+  <div class="mb-3">
+
+    <span class="badge bg-primary fs-6">
+      Total Applications: {{ applications.length }}
+    </span>
+
+    <span class="badge bg-success fs-6 ms-2">
+      Showing: {{ filteredApplications.length }}
+    </span>
+
+  </div>
+
+  <!-- EMPTY APPLICATION LIST -->
+  <div class="alert alert-warning text-center p-5" *ngIf="filteredApplications.length === 0">
+
+    <i class="bi bi-folder-x display-4"></i>
+
+    <h4 class="mt-3">No Applications Found</h4>
+
+    <p class="mb-0">
+      No applications match your search or filter.
+    </p>
+
+  </div>
+
+  <!-- APPLICATION TABLE -->
+  <div class="card shadow-sm" *ngIf="filteredApplications.length > 0">
+
+    <div class="table-responsive">
+
+      <table class="table table-hover align-middle mb-0">
+
+        <thead class="table-primary">
+
+          <tr>
+            <th>ID</th>
+            <th>Applicant Name</th>
+            <th>Email</th>
+            <th>Qualification</th>
+            <th>Job Role</th>
+            <th>Experience</th>
+            <th>Technical Skills</th>
+            <th>Expected Salary</th>
+            <th>Actions</th>
+          </tr>
+
+        </thead>
+
+        <tbody>
+
+          <tr *ngFor="let application of filteredApplications">
+
+            <td>{{ application.id }}</td>
+
+            <td class="fw-semibold">
+              {{ application.personalInformation.fullName }}
+            </td>
+
+            <td>
+              {{ application.personalInformation.email }}
+            </td>
+
+            <td>
+              {{ application.educationalInformation.qualification }}
+            </td>
+
+            <td>
+              {{ application.professionalInformation.jobRole }}
+            </td>
+
+            <td>
+              {{ application.professionalInformation.experienceType }}
+
+              <span *ngIf="application.professionalInformation.experienceType === 'Experienced'">
+                ({{ application.professionalInformation.yearsOfExperience }} years)
+              </span>
+            </td>
+
+            <td>
+              <span class="badge bg-info text-dark me-1" *ngFor="let skill of application.skills">
+                {{ skill.skillName }}
+              </span>
+            </td>
+
+            <td>
+              {{ application.professionalInformation.expectedSalary | currency:'INR':'symbol':'1.0-0' }}
+            </td>
+
+            <td>
+
+              <div class="d-flex gap-2">
+
+                <a [routerLink]="['/applications', application.id]" class="btn btn-sm btn-outline-primary"
+                  title="View Details">
+
+                  <i class="bi bi-eye"></i>
+
+                </a>
+
+                <button type="button" class="btn btn-sm btn-outline-danger" (click)="deleteApplication(application.id)"
+                  title="Delete">
+
+                  <i class="bi bi-trash"></i>
+
+                </button>
+
+              </div>
+
+            </td>
+
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+  </div>
+
+</div>
