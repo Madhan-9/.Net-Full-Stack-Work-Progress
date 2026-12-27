@@ -1,0 +1,30 @@
+C:\Users\DELL\Desktop\.Net FullStack Training\C Sharp(dotnet)\CourierManagementSystem\bin\Debug\net10.0\CourierManagementSystem.exe
+C:\Users\DELL\Desktop\.Net FullStack Training\C Sharp(dotnet)\CourierManagementSystem\bin\Debug\net10.0\CourierManagementSystem.deps.json
+C:\Users\DELL\Desktop\.Net FullStack Training\C Sharp(dotnet)\CourierManagementSystem\bin\Debug\net10.0\CourierManagementSystem.runtimeconfig.json
+C:\Users\DELL\Desktop\.Net FullStack Training\C Sharp(dotnet)\CourierManagementSystem\bin\Debug\net10.0\CourierManagementSystem.dll
+C:\Users\DELL\Desktop\.Net FullStack Training\C Sharp(dotnet)\CourierManagementSystem\bin\Debug\net10.0\CourierManagementSystem.pdb
+C:\Users\DELL\Desktop\.Net FullStack Training\C Sharp(dotnet)\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\.Net FullStack Training\C Sharp(dotnet)\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\.Net FullStack Training\C Sharp(dotnet)\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.AssemblyInfo.cs
+C:\Users\DELL\Desktop\.Net FullStack Training\C Sharp(dotnet)\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\.Net FullStack Training\C Sharp(dotnet)\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.sourcelink.json
+C:\Users\DELL\Desktop\.Net FullStack Training\C Sharp(dotnet)\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.dll
+C:\Users\DELL\Desktop\.Net FullStack Training\C Sharp(dotnet)\CourierManagementSystem\obj\Debug\net10.0\refint\CourierManagementSystem.dll
+C:\Users\DELL\Desktop\.Net FullStack Training\C Sharp(dotnet)\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.pdb
+C:\Users\DELL\Desktop\.Net FullStack Training\C Sharp(dotnet)\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.genruntimeconfig.cache
+C:\Users\DELL\Desktop\.Net FullStack Training\C Sharp(dotnet)\CourierManagementSystem\obj\Debug\net10.0\ref\CourierManagementSystem.dll
+C:\Users\DELL\Desktop\.Net FullStack Training\C Sharp(dotnet)\Day - 19\CourierManagementSystem\bin\Debug\net10.0\CourierManagementSystem.exe
+C:\Users\DELL\Desktop\.Net FullStack Training\C Sharp(dotnet)\Day - 19\CourierManagementSystem\bin\Debug\net10.0\CourierManagementSystem.deps.json
+C:\Users\DELL\Desktop\.Net FullStack Training\C Sharp(dotnet)\Day - 19\CourierManagementSystem\bin\Debug\net10.0\CourierManagementSystem.runtimeconfig.json
+C:\Users\DELL\Desktop\.Net FullStack Training\C Sharp(dotnet)\Day - 19\CourierManagementSystem\bin\Debug\net10.0\CourierManagementSystem.dll
+C:\Users\DELL\Desktop\.Net FullStack Training\C Sharp(dotnet)\Day - 19\CourierManagementSystem\bin\Debug\net10.0\CourierManagementSystem.pdb
+C:\Users\DELL\Desktop\.Net FullStack Training\C Sharp(dotnet)\Day - 19\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\.Net FullStack Training\C Sharp(dotnet)\Day - 19\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\.Net FullStack Training\C Sharp(dotnet)\Day - 19\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.AssemblyInfo.cs
+C:\Users\DELL\Desktop\.Net FullStack Training\C Sharp(dotnet)\Day - 19\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\.Net FullStack Training\C Sharp(dotnet)\Day - 19\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.sourcelink.json
+C:\Users\DELL\Desktop\.Net FullStack Training\C Sharp(dotnet)\Day - 19\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.dll
+C:\Users\DELL\Desktop\.Net FullStack Training\C Sharp(dotnet)\Day - 19\CourierManagementSystem\obj\Debug\net10.0\refint\CourierManagementSystem.dll
+C:\Users\DELL\Desktop\.Net FullStack Training\C Sharp(dotnet)\Day - 19\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.pdb
+C:\Users\DELL\Desktop\.Net FullStack Training\C Sharp(dotnet)\Day - 19\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.genruntimeconfig.cache
+C:\Users\DELL\Desktop\.Net FullStack Training\C Sharp(dotnet)\Day - 19\CourierManagementSystem\obj\Debug\net10.0\ref\CourierManagementSystem.dll
