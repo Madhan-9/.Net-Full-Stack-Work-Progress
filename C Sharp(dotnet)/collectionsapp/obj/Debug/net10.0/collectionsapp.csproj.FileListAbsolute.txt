@@ -1,0 +1,14 @@
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\collectionsapp\bin\Debug\net10.0\collectionsapp.exe
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\collectionsapp\bin\Debug\net10.0\collectionsapp.deps.json
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\collectionsapp\bin\Debug\net10.0\collectionsapp.runtimeconfig.json
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\collectionsapp\bin\Debug\net10.0\collectionsapp.dll
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\collectionsapp\bin\Debug\net10.0\collectionsapp.pdb
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\collectionsapp\obj\Debug\net10.0\collectionsapp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\collectionsapp\obj\Debug\net10.0\collectionsapp.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\collectionsapp\obj\Debug\net10.0\collectionsapp.AssemblyInfo.cs
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\collectionsapp\obj\Debug\net10.0\collectionsapp.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\collectionsapp\obj\Debug\net10.0\collectionsapp.dll
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\collectionsapp\obj\Debug\net10.0\refint\collectionsapp.dll
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\collectionsapp\obj\Debug\net10.0\collectionsapp.pdb
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\collectionsapp\obj\Debug\net10.0\collectionsapp.genruntimeconfig.cache
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\collectionsapp\obj\Debug\net10.0\ref\collectionsapp.dll

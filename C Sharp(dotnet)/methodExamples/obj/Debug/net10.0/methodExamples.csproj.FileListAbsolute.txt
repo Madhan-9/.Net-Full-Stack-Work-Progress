@@ -1,0 +1,14 @@
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\methodExamples\bin\Debug\net10.0\methodExamples.exe
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\methodExamples\bin\Debug\net10.0\methodExamples.deps.json
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\methodExamples\bin\Debug\net10.0\methodExamples.runtimeconfig.json
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\methodExamples\bin\Debug\net10.0\methodExamples.dll
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\methodExamples\bin\Debug\net10.0\methodExamples.pdb
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\methodExamples\obj\Debug\net10.0\methodExamples.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\methodExamples\obj\Debug\net10.0\methodExamples.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\methodExamples\obj\Debug\net10.0\methodExamples.AssemblyInfo.cs
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\methodExamples\obj\Debug\net10.0\methodExamples.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\methodExamples\obj\Debug\net10.0\methodExamples.dll
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\methodExamples\obj\Debug\net10.0\refint\methodExamples.dll
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\methodExamples\obj\Debug\net10.0\methodExamples.pdb
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\methodExamples\obj\Debug\net10.0\methodExamples.genruntimeconfig.cache
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\methodExamples\obj\Debug\net10.0\ref\methodExamples.dll

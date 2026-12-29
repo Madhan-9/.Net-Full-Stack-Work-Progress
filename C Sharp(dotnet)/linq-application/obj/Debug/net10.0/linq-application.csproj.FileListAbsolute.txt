@@ -1,0 +1,14 @@
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\linq-application\bin\Debug\net10.0\linq-application.exe
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\linq-application\bin\Debug\net10.0\linq-application.deps.json
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\linq-application\bin\Debug\net10.0\linq-application.runtimeconfig.json
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\linq-application\bin\Debug\net10.0\linq-application.dll
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\linq-application\bin\Debug\net10.0\linq-application.pdb
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\linq-application\obj\Debug\net10.0\linq-application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\linq-application\obj\Debug\net10.0\linq-application.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\linq-application\obj\Debug\net10.0\linq-application.AssemblyInfo.cs
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\linq-application\obj\Debug\net10.0\linq-application.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\linq-application\obj\Debug\net10.0\linq-application.dll
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\linq-application\obj\Debug\net10.0\refint\linq-application.dll
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\linq-application\obj\Debug\net10.0\linq-application.pdb
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\linq-application\obj\Debug\net10.0\linq-application.genruntimeconfig.cache
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\linq-application\obj\Debug\net10.0\ref\linq-application.dll

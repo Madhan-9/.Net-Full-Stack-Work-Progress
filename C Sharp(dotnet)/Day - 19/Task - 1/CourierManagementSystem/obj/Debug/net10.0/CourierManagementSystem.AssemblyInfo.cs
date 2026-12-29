@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CourierManagementSystem")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9e695821adcbd179a2923f608460ef6a324773fd")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+23d1c02a1718192e01eb5431a06f6fba46023c75")]
 [assembly: System.Reflection.AssemblyProductAttribute("CourierManagementSystem")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CourierManagementSystem")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

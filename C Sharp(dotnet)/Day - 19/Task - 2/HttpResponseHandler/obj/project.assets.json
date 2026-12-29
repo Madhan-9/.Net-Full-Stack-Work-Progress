@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\DELL\\Desktop\\.Net FullStack Training\\C Sharp(dotnet)\\Day - 19\\HttpResponseHandler\\HttpResponseHandler.csproj",
+      "projectUniqueName": "C:\\Users\\DELL\\Desktop\\.Net FullStack Training\\C Sharp(dotnet)\\Day - 19\\Task - 2\\HttpResponseHandler\\HttpResponseHandler.csproj",
       "projectName": "HttpResponseHandler",
-      "projectPath": "C:\\Users\\DELL\\Desktop\\.Net FullStack Training\\C Sharp(dotnet)\\Day - 19\\HttpResponseHandler\\HttpResponseHandler.csproj",
+      "projectPath": "C:\\Users\\DELL\\Desktop\\.Net FullStack Training\\C Sharp(dotnet)\\Day - 19\\Task - 2\\HttpResponseHandler\\HttpResponseHandler.csproj",
       "packagesPath": "C:\\Users\\DELL\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\DELL\\Desktop\\.Net FullStack Training\\C Sharp(dotnet)\\Day - 19\\HttpResponseHandler\\obj\\",
+      "outputPath": "C:\\Users\\DELL\\Desktop\\.Net FullStack Training\\C Sharp(dotnet)\\Day - 19\\Task - 2\\HttpResponseHandler\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\DELL\\AppData\\Roaming\\NuGet\\NuGet.Config"

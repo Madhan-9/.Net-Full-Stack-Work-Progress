@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HttpResponseHandler")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+84d54fa48b83d0ae4df4a4c884c2ff39cc0f4a3f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+23d1c02a1718192e01eb5431a06f6fba46023c75")]
 [assembly: System.Reflection.AssemblyProductAttribute("HttpResponseHandler")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HttpResponseHandler")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\DELL\\Desktop\\.Net FullStack Training\\C Sharp(dotnet)\\VehicleRentalSystem\\VehicleRentalSystem.csproj",
+      "projectUniqueName": "C:\\Users\\DELL\\Desktop\\.Net FullStack Training\\C Sharp(dotnet)\\Day - 18\\VehicleRentalSystem\\VehicleRentalSystem.csproj",
       "projectName": "VehicleRentalSystem",
-      "projectPath": "C:\\Users\\DELL\\Desktop\\.Net FullStack Training\\C Sharp(dotnet)\\VehicleRentalSystem\\VehicleRentalSystem.csproj",
+      "projectPath": "C:\\Users\\DELL\\Desktop\\.Net FullStack Training\\C Sharp(dotnet)\\Day - 18\\VehicleRentalSystem\\VehicleRentalSystem.csproj",
       "packagesPath": "C:\\Users\\DELL\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\DELL\\Desktop\\.Net FullStack Training\\C Sharp(dotnet)\\VehicleRentalSystem\\obj\\",
+      "outputPath": "C:\\Users\\DELL\\Desktop\\.Net FullStack Training\\C Sharp(dotnet)\\Day - 18\\VehicleRentalSystem\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\DELL\\AppData\\Roaming\\NuGet\\NuGet.Config"

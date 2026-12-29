@@ -1,0 +1,14 @@
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\oopsconcept\bin\Debug\net10.0\oopsconcept.exe
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\oopsconcept\bin\Debug\net10.0\oopsconcept.deps.json
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\oopsconcept\bin\Debug\net10.0\oopsconcept.runtimeconfig.json
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\oopsconcept\bin\Debug\net10.0\oopsconcept.dll
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\oopsconcept\bin\Debug\net10.0\oopsconcept.pdb
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\oopsconcept\obj\Debug\net10.0\oopsconcept.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\oopsconcept\obj\Debug\net10.0\oopsconcept.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\oopsconcept\obj\Debug\net10.0\oopsconcept.AssemblyInfo.cs
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\oopsconcept\obj\Debug\net10.0\oopsconcept.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\oopsconcept\obj\Debug\net10.0\oopsconcept.dll
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\oopsconcept\obj\Debug\net10.0\refint\oopsconcept.dll
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\oopsconcept\obj\Debug\net10.0\oopsconcept.pdb
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\oopsconcept\obj\Debug\net10.0\oopsconcept.genruntimeconfig.cache
+C:\Users\DELL\Desktop\Fullstack .Net\C sharp(dotnet)\oopsconcept\obj\Debug\net10.0\ref\oopsconcept.dll
