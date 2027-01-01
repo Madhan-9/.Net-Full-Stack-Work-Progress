@@ -1,0 +1,79 @@
+<h1 class="text-center fw-bold fst-italic">Login Form</h1>
+<h1 class="text-center bg-success text-white fw-bold fst-italic">Profile register</h1>
+
+<div class="container">
+  <form [formGroup]="profileForm" (ngSubmit)="handleProfileSubmit()" action="">
+
+    <div class="row">
+      <label for="">Name :</label>
+      <input class="form-control" type="text" formControlName="name" placeholder="Enter Name">
+    </div>
+    <div class="row">
+      <label for="">Email :</label>
+      <input class="form-control" type="email" formControlName="email" placeholder="Enter Email">
+    </div>
+    <div class="row">
+      <label for="">Age :</label>
+      <input class="form-control" type="number" formControlName="age" placeholder="18+">
+    </div>
+
+    <div formArrayName="skills" class="row">
+      @for (skill of profileForm.controls.skills.controls; track skill ;let i=$index) {
+      <div class="row">
+        <label for="">Skill {{i+1}}</label>
+        <div class="col">
+          <input class="form-control" type="text" [formControlName]="i" />
+        </div>
+        <div class="col">
+          <button class="btn btn-warning" type="button" (click)="removeSkill(i)">remove</button>
+        </div>
+      </div>
+      }
+    </div>
+
+    <button type="button" class="btn btn-primary" (click)="addSkill()">Add Skill</button>
+
+  </form>
+</div>
+
+
+<div class="container p-5 bg-warning-subtle">
+  <form action="" [formGroup]="loginForm" (ngSubmit)="handleLogin()">
+    <div class="row my-3">
+      <label for="">Username:</label>
+      <input formControlName="username" type="text" placeholder="Enter Username">
+
+
+
+      @if(loginForm.controls.username.hasError('email')) {
+      <p class="text-danger fw-bold fst-italic fs-6">Invalid Username!...</p>
+      }
+
+
+      @if(loginForm.controls.username.hasError('required')&&loginForm.controls.username.touched) {
+        <p class="text-danger fw-bold fst-italic fs-6">Username is required!...</p>
+      }
+
+    </div>
+    <div class="row my-3">
+      <label for="">Password:</label>
+      <input formControlName="password" type="text" placeholder="Enter Password">
+
+      @if(loginForm.controls.password.hasError('invalidPassword')) {
+      <p class="text-danger fw-bold fst-italic fs-6">Password contains all characters...</p>
+      }
+
+      @if(loginForm.controls.password.hasError('invalidPasswordSpecialChar') && loginForm.controls.password.touched) {
+      <p class="text-danger fw-bold fst-italic fs-6">Password required special char!...</p>
+      }
+      
+      @if(loginForm.controls.password.hasError('required')&&loginForm.controls.password.touched) {
+      <p class="text-danger fw-bold fst-italic fs-6">Password is required!...</p>
+      }
+    </div>
+    <div class="row my-3">
+      <button type="submit" class="btn btn-success">Sign In</button>
+      <button type="reset" class="btn btn-warning my-2">Cancel</button>
+    </div>
+  </form>
+</div>
